@@ -1,3 +1,3 @@
 # Sanus Mobile
 
-Aplicativo mobile do sistema Sanus :
+Aplicativo mobile do sistema Sanus
